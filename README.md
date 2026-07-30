@@ -20,20 +20,12 @@
 
 ---
 
-<div align="center">
-  
-![Samuel GitHub stats](https://github-readme-stats.vercel.app/api?username=samudasilva&show_icons=true&theme=prussian)
-
-</div>
-
----
-
 <div align= "center">
 
-![229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a](https://github.com/user-attachments/assets/b1288cdb-8b77-474d-8214-e2dcfede0de6)
+https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif
 
 <br><br>
 
 </div>
 
-### Sou um apaixonado por tecnologia e estou focado no meu avanço como desenvolvedor fullstack.💻
+### Sou um apaixonado por tecnologia trilhando o caminho do dev fullstack.💻
