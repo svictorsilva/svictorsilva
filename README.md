@@ -10,12 +10,6 @@
 
 ---
 
-<div align= "center">
-  
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=samudasilva&layout=compact&theme=prussian" width="415,5">
-
-</div>
-
 <p align="center">
   <img src="https://user-images.githubusercontent.com/74038190/212284087-bbe7e430-757e-4901-90bf-4cd2ce3e1852.gif" width="50"/>
   
