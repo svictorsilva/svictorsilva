@@ -1,5 +1,7 @@
 <img width="1294" height="427" alt="capa" src="https://github.com/user-attachments/assets/3af4a720-19d5-4319-b39e-a9faf19462ff" />
- <img src="./commit-animation.gif" alt="Animação de commits" width="700">
+<p align="center">
+  <img src="./commit-animation.gif" alt="Animação de commits" width="700">
+</p>
 
 <div align="center">
 
