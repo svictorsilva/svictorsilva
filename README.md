@@ -26,6 +26,6 @@
 
 <br><br>
 
-</div>
+<div align="center">
 
 ### Sou um apaixonado por tecnologia trilhando o caminho do dev fullstack.💻
