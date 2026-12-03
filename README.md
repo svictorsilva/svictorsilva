@@ -12,7 +12,7 @@
 
 <img src="./assets/title-about.svg" width="100%" alt="01. Sobre mim"/>
 
-<img src="./assets/about.svg" width="100%" alt="Sobre mim: desenvolvedor full-stack em Jundiaí, SP, formado em ADS, com 5+ anos em TI, focado em React, Next.js, Node.js e TypeScript."/>
+<img src="./assets/about.svg" width="100%" alt="Sobre mim: desenvolvedor full-stack em Jundiaí, SP, formado em ADS, com 5 anos em TI, focado em React, Next.js, Node.js e TypeScript."/>
 
 <br/>
 
