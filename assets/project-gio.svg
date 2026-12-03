@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="230" viewBox="0 0 400 230">
+<defs><linearGradient id="pg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#14261b"/><stop offset=".55" stop-color="#161b22"/></linearGradient></defs>
+<style></style>
+<rect x=".5" y=".5" width="399" height="229" rx="18" fill="url(#pg)" stroke="#30363d"/>
+<rect x="24" y="24" width="48" height="48" rx="12" fill="#0f2418" stroke="#1a7f37"/>
+<path transform="translate(36,36)" d="M2 5a2 2 0 0 1 2-2h5l2 2.5h9a2 2 0 0 1 2 2V19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2Z" fill="none" stroke="#39d353" stroke-width="2" stroke-linejoin="round"/>
+<rect x="333.8" y="34" width="42.2" height="26" rx="13" fill="none" stroke="#30363d"/>
+<text x="354.9" y="52" text-anchor="middle" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="12" font-weight="600" fill="#8b949e">Web</text>
+<text x="24" y="110" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="23" font-weight="700" fill="#e6edf3">Projeto GIO</text><text x="24" y="140" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="15" fill="#8b949e">Aplicação web desenvolvida com</text><text x="24" y="162" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="15" fill="#8b949e">JavaScript.</text><circle cx="32" cy="200" r="7" fill="#f1e05a"/>
+<text x="46" y="205" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14" fill="#8b949e">JavaScript</text>
+<text x="376" y="206" text-anchor="end" font-family="'Segoe UI', Inter, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="14" font-weight="700" fill="#39d353">Ver projeto →</text>
+</svg>
