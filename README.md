@@ -1,34 +1,37 @@
-
-<p align="center">
-  <img src="./commit-animation.gif" alt="Animação de commits" width="700">
-</p>
-
 <div align="center">
 
-[![My Skills](https://skillicons.dev/icons?i=linkedin)](https://www.linkedin.com/in/shimusilva/) 
-[![My Skills](https://skillicons.dev/icons?i=instagram)](https://www.instagram.com/shimusilva)
-[![My Skills](https://skillicons.dev/icons?i=gmail)](mailto:shimu.dasilva@gmail.com)
+<img src="./assets/header.svg" width="100%" alt="Samuel Silva — Desenvolvedor Full-Stack"/>
 
-</div>
+<br/>
 
----
+<a href="https://www.linkedin.com/in/samuelvictorsilva/"><img src="./assets/btn-linkedin.svg" height="44" alt="LinkedIn"/></a>&nbsp;
+<a href="mailto:sv.silvacontato@gmail.com"><img src="./assets/btn-email.svg" height="44" alt="E-mail"/></a>&nbsp;
+<a href="https://github.com/svictorsilva/portfolio"><img src="./assets/btn-portfolio.svg" height="44" alt="Portfólio"/></a>
 
-<p align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212284087-bbe7e430-757e-4901-90bf-4cd2ce3e1852.gif" width="50"/>
-  
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=git,html,css,sass,ts,javascript,java,python,figma,wordpress,bootstrap,mysql,php,cs,cpp" />
-  </a>
-</p>
+<br/>
 
----
+<img src="./assets/title-about.svg" width="100%" alt="01. Sobre mim"/>
 
-<div align= "center">
+<img src="./assets/about.svg" width="100%" alt="Sobre mim: desenvolvedor full-stack em Jundiaí, SP, formado em ADS, com 5+ anos em TI, focado em React, Next.js, Node.js e TypeScript."/>
 
-<img src="https://user-images.githubusercontent.com/74038190/225813708-98b745f2-7d22-48cf-9150-083f1b00d6c9.gif" width="500">
+<br/>
 
-<br><br>
+<img src="./assets/title-stack.svg" width="100%" alt="02. Tecnologias"/>
 
-<div align="center">
+<img src="./assets/stack.svg" width="100%" alt="Front-end: HTML5, CSS3, Sass, JavaScript, TypeScript, React, Next.js, Bootstrap. Back-end e dados: Node.js, Python, C#, Java, PHP, C++, MySQL. Ferramentas: Git, GitHub, Docker, Figma, WordPress."/>
 
-### Sou um apaixonado por tecnologia trilhando o caminho do dev fullstack.💻
+<br/>
+
+<img src="./assets/title-projects.svg" width="100%" alt="03. Projetos em destaque"/>
+
+<a href="https://github.com/svictorsilva/portfolio"><img src="./assets/project-portfolio.svg" width="32%" alt="portfolio"/></a>
+<a href="https://github.com/svictorsilva/Projeto-Amigo-Secreto"><img src="./assets/project-amigo-secreto.svg" width="32%" alt="Projeto Amigo Secreto"/></a>
+<a href="https://github.com/svictorsilva/Projeto-GIO"><img src="./assets/project-gio.svg" width="32%" alt="Projeto GIO"/></a>
+
+<br/>
+
+<img src="./assets/title-contact.svg" width="100%" alt="04. Vamos conversar?"/>
+
+<a href="https://www.linkedin.com/in/samuelvictorsilva/"><img src="./assets/btn-linkedin.svg" height="52" alt="LinkedIn"/></a>&nbsp;
+<a href="mailto:sv.silvacontato@gmail.com"><img src="./assets/btn-email.svg" height="52" alt="E-mail"/></a>&nbsp;
+<a href="https://github.com/svictorsilva"><img src="./assets/btn-github.sv
